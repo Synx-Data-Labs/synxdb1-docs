@@ -235,7 +235,7 @@ FORMAT '[TEXT|CSV]' (delimiter[=|&lt;space&gt;][E]'&lt;delim_value&gt;');
 <pre><code class="language-shell">$ echo 'Prague,Jan,101,4875.33
 Rome,Mar,87,1557.39
 Bangalore,May,317,8936.99
-Beijing,Jul,411,11600.67' &gt; /tmp/pxf_s3_simple.txt
+Seattle,Jul,411,11600.67' &gt; /tmp/pxf_s3_simple.txt
 </code></pre>
 <p>Note the use of the comma (<code>,</code>) to separate the four data fields.</p>
 </li>
@@ -270,7 +270,7 @@ Beijing,Jul,411,11600.67' &gt; /tmp/pxf_s3_simple.txt
  Prague        | Jan   |        101 |     4875.33
  Rome          | Mar   |         87 |     1557.39
  Bangalore     | May   |        317 |     8936.99
- Beijing       | Jul   |        411 |    11600.67
+ Seattle       | Jul   |        411 |    11600.67
 (4 rows)
 </code></pre>
 </li>
@@ -444,7 +444,7 @@ postgres=# INSERT INTO pxf_s3_writetbl_1 VALUES ( 'Cleveland', 'Oct', 3812, 9664
  Frankfurt | Mar   |        777 |     3956.98
  Prague    | Jan   |        101 |     4875.33
  Bangalore | May   |        317 |     8936.99
- Beijing   | Jul   |        411 |    11600.67
+ Seattle   | Jul   |        411 |    11600.67
  Cleveland | Oct   |       3812 |    96645.37
 (6 rows)
 </code></pre>

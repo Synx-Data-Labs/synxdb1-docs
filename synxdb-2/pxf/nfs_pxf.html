@@ -272,7 +272,7 @@ FORMAT '[TEXT|CSV|CUSTOM]' (&lt;formatting-properties>);
 <pre><code class="language-shell">$ echo 'Prague,Jan,101,4875.33
 Rome,Mar,87,1557.39
 Bangalore,May,317,8936.99
-Beijing,Jul,411,11600.67' &gt; /mnt/extdata/pxffs/ex1/somedata.csv
+Seattle,Jul,411,11600.67' &gt; /mnt/extdata/pxffs/ex1/somedata.csv
 </code></pre>
 </li>
 </ol>
@@ -294,7 +294,7 @@ Beijing,Jul,411,11600.67' &gt; /mnt/extdata/pxffs/ex1/somedata.csv
 <pre><code class="language-sql">gpadmin=# SELECT * FROM pxf_read_nfs ORDER BY num_orders DESC;
  location  | month | num_orders | total_sales 
 -----------+-------+------------+-------------
- Beijing   | Jul   |        411 |    11600.67
+ Seattle   | Jul   |        411 |    11600.67
  Bangalore | May   |        317 |     8936.99
  Prague    | Jan   |        101 |     4875.33
  Rome      | Mar   |         87 |     1557.39
@@ -328,7 +328,7 @@ INSERT 0 1
 -----------+-------+------------+-------------
  Cleveland | Oct   |       3812 |    96645.37
  Frankfurt | Mar   |        777 |     3956.98
- Beijing   | Jul   |        411 |    11600.67
+ Seattle   | Jul   |        411 |    11600.67
  Bangalore | May   |        317 |     8936.99
  Prague    | Jan   |        101 |     4875.33
  Rome      | Mar   |         87 |     1557.39

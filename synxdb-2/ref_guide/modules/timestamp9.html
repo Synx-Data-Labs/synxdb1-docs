@@ -210,7 +210,7 @@
 
    TimeZone 
 -------------- 
-Asia/Shanghai 
+Australia/Perth 
 (1 row) 
 	
 =# SELECT 0::BIGINT::TIMESTAMP9_LTZ; 
@@ -225,7 +225,7 @@ Asia/Shanghai
 
    TimeZone 
 -------------- 
-Asia/Shanghai 
+Australia/Perth 
 (1 row) 
 
  =# SELECT '2023-01-01'::DATE::TIMESTAMP9_LTZ; 
@@ -247,7 +247,7 @@ Asia/Shanghai
 
    TimeZone 
 --------------- 
-Asia/Shanghai 
+Australia/Perth 
 (1 row) 
 
 Time: 0.411 ms 
@@ -275,14 +275,14 @@ Time: 0.691 ms
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp9_ltz-to-bigint"><a class="header" href="#convert-timestamp9_ltz-to-bigint"><a id="conversion_5"></a>Convert <code>TIMESTAMP9_LTZ</code> to <code>BIGINT</code></a></h4>
-<pre><code>=# SELECT '2023-01-01 00:00:00.123456 Asia/Shanghai'::TIMESTAMP9_LTZ::BIGINT; 
+<pre><code>=# SELECT '2023-01-01 00:00:00.123456 Australia/Perth'::TIMESTAMP9_LTZ::BIGINT; 
 
         int8 
 --------------------- 
 1672502400123456000 
 (1 row) 
 
-=# SELECT '1969-01-01 00:00:00.123456 Asia/Shanghai'::TIMESTAMP9_LTZ::BIGINT; 
+=# SELECT '1969-01-01 00:00:00.123456 Australia/Perth'::TIMESTAMP9_LTZ::BIGINT; 
 
         int8 
 -------------------- 
@@ -290,9 +290,9 @@ Time: 0.691 ms
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp9_ltz-to-date"><a class="header" href="#convert-timestamp9_ltz-to-date"><a id="conversion_6"></a>Convert <code>TIMESTAMP9_LTZ</code> to <code>DATE</code></a></h4>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
-=# SELECT '2023-01-02 02:59:59 Asia/Shanghai'::TIMESTAMPTZ::DATE; 
+=# SELECT '2023-01-02 02:59:59 Australia/Perth'::TIMESTAMPTZ::DATE; 
     date 
 ------------ 
 2023-01-02 
@@ -300,7 +300,7 @@ SET
 
 =# SET TIMEZONE TO 'UTC+0'; 
 SET 
-=# SELECT '2023-01-02 02:59:59 Asia/Shanghai'::TIMESTAMPTZ::DATE; 
+=# SELECT '2023-01-02 02:59:59 Australia/Perth'::TIMESTAMPTZ::DATE; 
     date 
 ------------ 
 2023-01-01 
@@ -308,9 +308,9 @@ SET
 </code></pre>
 <h4 id="convert-timestamp9_ltz-to-timestamp-without-time-zonetimestamp"><a class="header" href="#convert-timestamp9_ltz-to-timestamp-without-time-zonetimestamp"><a id="conversion_7"></a>Convert <code>TIMESTAMP9_LTZ</code> to <code>TIMESTAMP WITHOUT TIME ZONE/TIMESTAMP</code></a></h4>
 <p><strong>Example 1</strong></p>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
-=# SELECT '2023-01-02 02:59:59 Asia/Shanghai'::TIMESTAMP9_LTZ::TIMESTAMP; 
+=# SELECT '2023-01-02 02:59:59 Australia/Perth'::TIMESTAMP9_LTZ::TIMESTAMP; 
 
       timestamp 
 --------------------- 
@@ -320,7 +320,7 @@ SET
 =# SET TIMEZONE TO 'UTC+0'; 
 
 SET 
-=# SELECT '2023-01-02 02:59:59 Asia/Shanghai'::TIMESTAMP9_LTZ::TIMESTAMP; 
+=# SELECT '2023-01-02 02:59:59 Australia/Perth'::TIMESTAMP9_LTZ::TIMESTAMP; 
 
       timestamp 
 --------------------- 
@@ -328,9 +328,9 @@ SET
 (1 row) 
 </code></pre>
 <p><strong>Example 2 – Truncation of the fractional part</strong></p>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
-=# SELECT '2023-01-02 02:59:59.123456789 Asia/Shanghai'::TIMESTAMP9_LTZ::TIMESTAMP; 
+=# SELECT '2023-01-02 02:59:59.123456789 Australia/Perth'::TIMESTAMP9_LTZ::TIMESTAMP; 
 
          timestamp 
 ---------------------------- 
@@ -338,8 +338,8 @@ SET
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp9_ltz-to-timestamp-with-time-zonetimestamp"><a class="header" href="#convert-timestamp9_ltz-to-timestamp-with-time-zonetimestamp"><a id="conversion_8"></a>Convert <code>TIMESTAMP9_LTZ</code> to <code>TIMESTAMP WITH TIME ZONE/TIMESTAMP</code></a></h4>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
-=# SELECT '2023-01-02 02:59:59.123456789 Asia/Shanghai'::TIMESTAMP9_LTZ::TIMESTAMPTZ; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
+=# SELECT '2023-01-02 02:59:59.123456789 Australia/Perth'::TIMESTAMP9_LTZ::TIMESTAMPTZ; 
           timestamptz 
 ------------------------------- 
 2023-01-02 02:59:59.123456+08 
@@ -369,9 +369,9 @@ SET
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp-with-time-zonetimestamp-to-timestamp9_ntz"><a class="header" href="#convert-timestamp-with-time-zonetimestamp-to-timestamp9_ntz"><a id="conversion_12"></a>Convert <code>TIMESTAMP WITH TIME ZONE/TIMESTAMP</code> to <code>TIMESTAMP9_NTZ</code></a></h4>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
-=# SELECT '2023-01-01 00:00:00.123456 Asia/Shanghai'::TIMESTAMPTZ::TIMESTAMP9_NTZ; 
+=# SELECT '2023-01-01 00:00:00.123456 Australia/Perth'::TIMESTAMPTZ::TIMESTAMP9_NTZ; 
         timestamp9_ntz 
 ------------------------------- 
 2023-01-01 00:00:00.123456000 
@@ -379,7 +379,7 @@ SET
 
 =# SET TIMEZONE TO 'UTC+0'; 
 SET 
-=# SELECT '2023-01-01 00:00:00.123456 Asia/Shanghai'::TIMESTAMPTZ::TIMESTAMP9_NTZ; 
+=# SELECT '2023-01-01 00:00:00.123456 Australia/Perth'::TIMESTAMPTZ::TIMESTAMP9_NTZ; 
         timestamp9_ntz 
 ------------------------------- 
 2022-12-31 16:00:00.123456000 
@@ -413,7 +413,7 @@ SET
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp9_ntz-to-timestamp-with-time-zonetimestamp"><a class="header" href="#convert-timestamp9_ntz-to-timestamp-with-time-zonetimestamp"><a id="conversion_16"></a>Convert <code>TIMESTAMP9_NTZ</code> to <code>TIMESTAMP WITH TIME ZONE/TIMESTAMP</code></a></h4>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
 =# SELECT '2023-01-01 23:00:00.123456789'::TIMESTAMP9_NTZ::TIMESTAMPTZ; 
           timestamptz 
@@ -431,9 +431,9 @@ SET
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp9_ltz-to-timestamp9_ntz"><a class="header" href="#convert-timestamp9_ltz-to-timestamp9_ntz"><a id="conversion_17"></a>Convert <code>TIMESTAMP9_LTZ</code> to <code>TIMESTAMP9_NTZ</code></a></h4>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
-=# SELECT '2023-01-01 23:00:00.123456789 Asia/Shanghai'::TIMESTAMP9_LTZ::TIMESTAMP9_NTZ; 
+=# SELECT '2023-01-01 23:00:00.123456789 Australia/Perth'::TIMESTAMP9_LTZ::TIMESTAMP9_NTZ; 
         timestamp9_ntz 
 ------------------------------- 
 2023-01-01 23:00:00.123456789 
@@ -441,14 +441,14 @@ SET
 
 =# SET TIMEZONE TO 'UTC+0'; 
 SET 
-=# SELECT '2023-01-01 23:00:00.123456789 Asia/Shanghai'::TIMESTAMP9_LTZ::TIMESTAMP9_NTZ; 
+=# SELECT '2023-01-01 23:00:00.123456789 Australia/Perth'::TIMESTAMP9_LTZ::TIMESTAMP9_NTZ; 
         timestamp9_ntz 
 ------------------------------- 
 2023-01-01 15:00:00.123456789 
 (1 row) 
 </code></pre>
 <h4 id="convert-timestamp9_ntz-to-timestamp9_ltz"><a class="header" href="#convert-timestamp9_ntz-to-timestamp9_ltz"><a id="conversion_18"></a>Convert <code>TIMESTAMP9_NTZ</code> to <code>TIMESTAMP9_LTZ</code></a></h4>
-<pre><code>=# SET TIMEZONE TO 'Asia/Shanghai'; 
+<pre><code>=# SET TIMEZONE TO 'Australia/Perth'; 
 SET 
 =# SELECT '2023-01-01 23:00:00.123456789'::TIMESTAMP9_NTZ::TIMESTAMP9_LTZ; 
            timestamp9_ltz 
@@ -524,7 +524,7 @@ HINT:  Could not choose a best candidate operator. You might need to add explici
 <h3 id="timestamp9_ltz-examples"><a class="header" href="#timestamp9_ltz-examples"><code>TIMESTAMP9_LTZ</code> Examples</a></h3>
 <h4 id="valid-input-for-timestamp9_ltz"><a class="header" href="#valid-input-for-timestamp9_ltz">Valid input for <code>TIMESTAMP9_LTZ</code></a></h4>
 <p>Valid input for the <code>TIMESTAMP9_LTZ</code> consists of the concatenation of a date and a time, followed by an optional time zone. Users can specify the fractional part of second up to 9 digits (in nanosecond precision).</p>
-<pre><code>The current system’s TIMEZONE parameter is ‘Asia/Shanghai’ 
+<pre><code>The current system’s TIMEZONE parameter is ‘Australia/Perth’ 
 
 SELECT '2023-02-20 00:00:00.123456789 +0200'::TIMESTAMP9_LTZ; 
 
@@ -554,7 +554,7 @@ SELECT '2023-02-20 00:00:00.123456789'::TIMESTAMP9_LTZ;
 <h3 id="timestamp9_ntz-examples"><a class="header" href="#timestamp9_ntz-examples"><code>TIMESTAMP9_NTZ</code> Examples</a></h3>
 <h4 id="valid-input-for-timestamp9_ntz"><a class="header" href="#valid-input-for-timestamp9_ntz">Valid input for <code>TIMESTAMP9_NTZ</code></a></h4>
 <p>As with <code>TIMESTAMP9_LTZ</code>, valid input for the <code>TIMESTAMP9_NTZ</code> data type consists of the concatenation of a date and a time, followed by an optional time zone. Users can specify the fractional part of second up to 9 digits (in nanosecond precision). The difference is that, if the user specifies time zone in the input string, <code>TIMESTAMP9_NTZ</code> will ignore it and store the remaining timestamp as UTC time without applying any time zone offset.</p>
-<p>The current system’s TIMEZONE parameter is ‘Asia/Shanghai’</p>
+<p>The current system’s TIMEZONE parameter is ‘Australia/Perth’</p>
 <pre><code>=# SELECT '2023-02-20 00:00:00.123456789 +0200'::TIMESTAMP9_NTZ;
         timestamp9_ntz
 -------------------------------

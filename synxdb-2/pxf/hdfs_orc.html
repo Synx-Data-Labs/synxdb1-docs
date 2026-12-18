@@ -315,7 +315,7 @@ The PXF <code>hdfs:orc</code> profile supports the following <em>read</em> optio
 <pre><code class="language-shell">$ echo '{"location": "Prague", "month": "Jan","num_orders": 101, "total_sales": 4875.33, "items_sold": ["boots", "hats"]}
 {"location": "Rome", "month": "Mar","num_orders": 87, "total_sales": 1557.39, "items_sold": ["coats"]}
 {"location": "Bangalore", "month": "May","num_orders": 317, "total_sales": 8936.99, "items_sold": ["winter socks", "long-sleeved shirts", "boots"]}
-{"location": "Beijing", "month": "Jul","num_orders": 411, "total_sales": 11600.67, "items_sold": ["hoodies/sweaters", "pants"]}
+{"location": "Seattle", "month": "Jul","num_orders": 411, "total_sales": 11600.67, "items_sold": ["hoodies/sweaters", "pants"]}
 {"location": "Los Angeles", "month": "Dec","num_orders": 0, "total_sales": 0.00, "items_sold": null}' &gt; /tmp/sampledata.json
 </code></pre>
 </li>
@@ -355,7 +355,7 @@ The PXF <code>hdfs:orc</code> profile supports the following <em>read</em> optio
  Prague      | Jan   |        101 |     4875.33 | {boots,hats}
  Rome        | Mar   |         87 |     1557.39 | {coats}
  Bangalore   | May   |        317 |     8936.99 | {"winter socks","long-sleeved shirts",boots}
- Beijing     | Jul   |        411 |    11600.67 | {hoodies/sweaters,pants}
+ Seattle     | Jul   |        411 |    11600.67 | {hoodies/sweaters,pants}
  Los Angeles | Dec   |          0 |        0.00 |
 (5 rows)
 </code></pre>
@@ -368,7 +368,7 @@ The PXF <code>hdfs:orc</code> profile supports the following <em>read</em> optio
 -----------+-------+------------+-------------+----------------------------------------------
  Prague    | Jan   |        101 |     4875.33 | {boots,hats}
  Bangalore | May   |        317 |     8936.99 | {"winter socks","long-sleeved shirts",boots}
- Beijing   | Jul   |        411 |    11600.67 | {hoodies/sweaters,pants}
+ Seattle   | Jul   |        411 |    11600.67 | {hoodies/sweaters,pants}
 (3 rows)
 </code></pre>
 </li>
