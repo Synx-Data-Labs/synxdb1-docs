@@ -2104,7 +2104,7 @@ COPY BINARY DIRECTORY TABLE &#39;&lt;directory_table_name&gt;&#39; &#39;&lt;rela
 <p><code class="docutils literal notranslate"><span class="pre">--plugin-config</span> <span class="pre">&lt;config-of-remote-directory&gt;</span></code>: This parameter points to the configuration file with remote directory information. For example, <code class="docutils literal notranslate"><span class="pre">--plugin-config</span> <span class="pre">/home/gpadmin/s3.yaml</span></code>. The file content is as follows:</p>
 <div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="nt">executablepath</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">/usr/local/cloudberry-db-1.6.0+dev.58.geb9f37ef/bin/gpbackup_s3_plugin</span>
 <span class="nt">options</span><span class="p">:</span>
-<span class="nt">endpoint</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://obs.***.myhuaweicloud.com</span>
+<span class="nt">endpoint</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://obs.&lt;region&gt;.example.com</span>
 <span class="nt">aws_access_key_id</span><span class="p">:</span><span class="w"> </span><span class="err">***</span>
 <span class="nt">aws_secret_access_key</span><span class="p">:</span><span class="w"> </span><span class="err">***</span>
 <span class="nt">bucket</span><span class="p">:</span><span class="w">  </span><span class="err">***</span>

@@ -237,13 +237,13 @@ under the License.
 <pre><code>Prague,Jan,101,4875.33
 Rome,Mar,87,1557.39
 Bangalore,May,317,8936.99
-Beijing,Jul,411,11600.67
+Seattle,Jul,411,11600.67
 San Francisco,Sept,156,6846.34
 Paris,Nov,159,7134.56
 San Francisco,Jan,113,5397.89
 Prague,Dec,333,9894.77
 Bangalore,Jul,271,8320.55
-Beijing,Dec,100,4248.41
+Seattle,Dec,100,4248.41
 </code></pre>
 </li>
 </ol>
@@ -354,12 +354,12 @@ FORMAT 'CUSTOM|TEXT' (FORMATTER='pxfwritable_import' | delimiter='&lt;delim&gt;'
 </li>
 <li>
 <p>Query the external table:</p>
-<pre><code class="language-sql">postgres=# SELECT * FROM salesinfo_hivetextprofile WHERE location='Beijing';
+<pre><code class="language-sql">postgres=# SELECT * FROM salesinfo_hivetextprofile WHERE location='Seattle';
 </code></pre>
 <pre><code class="language-shell"> location | month | number_of_orders | total_sales
 ----------+-------+------------------+-------------
- Beijing  | Jul   |              411 |    11600.67
- Beijing  | Dec   |              100 |     4248.41
+ Seattle  | Jul   |              411 |    11600.67
+ Seattle  | Dec   |              100 |     4248.41
 (2 rows)
 </code></pre>
 </li>
@@ -406,7 +406,7 @@ FORMAT 'CUSTOM|TEXT' (FORMATTER='pxfwritable_import' | delimiter='&lt;delim&gt;'
  Prague        |     4875.33
  Rome          |     1557.39
  Bangalore     |     8936.99
- Beijing       |    11600.67
+ Seattle       |    11600.67
  ...
 </code></pre>
 </li>
@@ -571,7 +571,7 @@ Time: 425.416 ms
 <pre><code>3,Prague,1%2%3,zone:euro%status:up
 89,Rome,4%5%6,zone:euro
 400,Bangalore,7%8%9,zone:apac%status:pending
-183,Beijing,0%1%2,zone:apac
+183,Seattle,0%1%2,zone:apac
 94,Sacramento,3%4%5,zone:noam%status:down
 101,Paris,6%7%8,zone:euro%status:up
 56,Frankfurt,9%0%1,zone:euro
@@ -629,7 +629,7 @@ Time: 425.416 ms
      3 | Prague     | [1,2,3]  | {"zone":"euro","status":"up"}
     89 | Rome       | [4,5,6]  | {"zone":"euro"}
    400 | Bangalore  | [7,8,9]  | {"zone":"apac","status":"pending"}
-   183 | Beijing    | [0,1,2]  | {"zone":"apac"}
+   183 | Seattle    | [0,1,2]  | {"zone":"apac"}
     94 | Sacramento | [3,4,5]  | {"zone":"noam","status":"down"}
    101 | Paris      | [6,7,8]  | {"zone":"euro","status":"up"}
     56 | Frankfurt  | [9,0,1]  | {"zone":"euro"}
@@ -820,7 +820,7 @@ hive&gt; ALTER TABLE hive_multiformpart ADD PARTITION (year = '2016') LOCATION '
 <pre><code class="language-sql">hive&gt; SELECT * from hive_multiformpart;
 ...
 Bangalore	Jul	271	8320.55	2016
-Beijing	Dec	100	4248.41	2016
+Seattle	Dec	100	4248.41	2016
 Prague	Jan	101	4875.33	2013
 Rome	Mar	87	1557.39	2013
 ...
@@ -857,7 +857,7 @@ hive&gt; quit;
  ....
  Prague        | Dec   |              333 |     9894.77 | 2013
  Bangalore     | Jul   |              271 |     8320.55 | 2013
- Beijing       | Dec   |              100 |     4248.41 | 2013
+ Seattle       | Dec   |              100 |     4248.41 | 2013
  Prague        | Jan   |              101 |     4875.33 | 2016
  Rome          | Mar   |               87 |     1557.39 | 2016
  Bangalore     | May   |              317 |     8936.99 | 2016

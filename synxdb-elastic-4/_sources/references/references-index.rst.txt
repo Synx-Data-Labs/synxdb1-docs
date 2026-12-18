@@ -1,7 +1,0 @@
-Reference Guide
-***********************
-
-.. toctree::
-   :maxdepth: 2
-
-   sql-stmts/sql-stmts-index

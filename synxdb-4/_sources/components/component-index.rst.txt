@@ -1,7 +1,0 @@
-Component Guides
-********************
-
-.. toctree:: 
-   :maxdepth: 2
-
-   zombodb

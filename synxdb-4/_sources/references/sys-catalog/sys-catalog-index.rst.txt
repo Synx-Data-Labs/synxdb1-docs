@@ -1,8 +1,0 @@
-System Catalogs
-********************
-
-.. toctree:: 
-   :maxdepth: 2
-
-   sys-views
-   gp-toolkit-schema

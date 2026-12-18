@@ -211,7 +211,7 @@ FORMAT '[TEXT|CSV]' (delimiter[=|&lt;space&gt;][E]'&lt;delim_value&gt;');
 <pre><code class="language-shell">$ echo 'Prague,Jan,101,4875.33
 Rome,Mar,87,1557.39
 Bangalore,May,317,8936.99
-Beijing,Jul,411,11600.67' &gt; /tmp/pxf_hdfs_simple.txt
+Seattle,Jul,411,11600.67' &gt; /tmp/pxf_hdfs_simple.txt
 </code></pre>
 <p>Note the use of the comma (<code>,</code>) to separate the four data fields.</p>
 </li>
@@ -246,7 +246,7 @@ Beijing,Jul,411,11600.67' &gt; /tmp/pxf_hdfs_simple.txt
  Prague        | Jan   |        101 |     4875.33
  Rome          | Mar   |         87 |     1557.39
  Bangalore     | May   |        317 |     8936.99
- Beijing       | Jul   |        411 |    11600.67
+ Seattle       | Jul   |        411 |    11600.67
 (4 rows)
 </code></pre>
 </li>
@@ -402,7 +402,7 @@ Cleveland,Oct,3812,96645.37
 Prague,Jan,101,4875.33
 Rome,Mar,87,1557.39
 Bangalore,May,317,8936.99
-Beijing,Jul,411,11600.67
+Seattle,Jul,411,11600.67
 </code></pre>
 <p>Because you specified comma (<code>,</code>) as the delimiter when you created the writable external table, this character is the field separator used in each record of the HDFS data.</p>
 </li>
@@ -424,7 +424,7 @@ Beijing,Jul,411,11600.67
  Frankfurt | Mar   |        777 |     3956.98
  Prague    | Jan   |        101 |     4875.33
  Bangalore | May   |        317 |     8936.99
- Beijing   | Jul   |        411 |    11600.67
+ Seattle   | Jul   |        411 |    11600.67
  Cleveland | Oct   |       3812 |    96645.37
 (6 rows)
 </code></pre>
